@@ -1,0 +1,6 @@
+{
+  "name": "ClearFolio — ATS-Friendly Resume Builder",
+  "description": "Minimalist ATS-compliant resume builder with real-time live preview, job description matching, AI writing assistance, and selectable PDF/DOCX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
